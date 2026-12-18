@@ -4,6 +4,8 @@ O caixa dos próximos 90 dias, dia a dia, e o que uma régua de cobrança faz co
 
 Projeto autoral de [Nathan Neemias](https://github.com/nathan-neemias) para mostrar como penso produto. **Todos os dados são fictícios.**
 
+Veja rodando, como vídeo e em tela cheia, em [nathanneemias.netlify.app](https://nathanneemias.netlify.app/#sistemas).
+
 ![Fluxo simulando 28% de atraso](docs/tela.png)
 
 ## O que funciona
